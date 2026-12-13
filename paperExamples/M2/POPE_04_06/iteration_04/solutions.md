@@ -1,0 +1,1 @@
+One best reconstructed real witness retained. The five binary64 coefficients and initial values uniquely specify the rational reconstruction. No complex roots enumerated. Total stationary solutions unknown.

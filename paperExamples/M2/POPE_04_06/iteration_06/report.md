@@ -1,0 +1,5 @@
+# Augmented quadratic identities and projective box certification
+
+Certified globally within tolerance. The separate verifier covered all four projective charts with 84,599 boxes, checking 676,792 corner matrices (289 by exact integer fallback). The full-SSE gap is below 4.951e-10.
+
+Full SSE 0.5459480784633106, half-SSE 0.2729740392316553. Lower bound 0.5459480779683107, gap 4.95000040956e-10, tolerance 5.50367543187e-10. Parameters a,b,d and fitted initial outputs: [-0.33725216123147406, 0.755179892458776, -1.6569416187664556, 0.18486116155287585, 0.8132220667688718]. Trajectory: [0.18486116155287585, 0.8132220667688718, -0.3837507632469012, 1.2606391015685272, 0.08662654242434432, 0.7418483234514587, -0.2912526180728301, 1.0164620443323227, -0.07221916292420551, 0.9136005993966655]. Original recurrence residual exactly zero.

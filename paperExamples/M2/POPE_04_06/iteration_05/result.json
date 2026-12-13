@@ -1,0 +1,97 @@
+{
+  "best": {
+    "q": [
+      -0.33725217177977074,
+      0.7551798894165722,
+      -1.6569415997677979,
+      0.18486117887004572,
+      0.8132220769960091
+    ],
+    "trajectory": [
+      0.18486117887004572,
+      0.8132220769960091,
+      -0.38375078636964555,
+      1.2606391503949421,
+      0.08662656651986485,
+      0.7418482921846199,
+      -0.29125262132972235,
+      1.0164620074433943,
+      -0.0722191807201256,
+      0.9136005993734264
+    ],
+    "sse": 0.5459480784633143,
+    "half_sse": 0.27297403923165714,
+    "upper": 0.5459480784633143,
+    "exact_feasible": true,
+    "residuals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      1.0467084619722877,
+      2.5212783007898842,
+      1.6031614684706315,
+      1.9040186683789078,
+      0.7133425245094625,
+      2.0329240148867886,
+      1.1255042838199534,
+      1.8272011987468528
+    ]
+  },
+  "lower": 0.0625,
+  "gap": 0.4834480784633143,
+  "threshold": 5.503675431869122e-10,
+  "scale": 5.493675431869121,
+  "policy": {
+    "policy_id": "shared-numerical-optimality-v1",
+    "feasibility_atol": 1e-10,
+    "feasibility_rtol": 1e-08,
+    "objective_gap_atol": 1e-12,
+    "objective_gap_rtol": 1e-10
+  },
+  "status": "Not certain",
+  "degree": {
+    "recurrences": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "normalization": 1,
+    "objective": 1,
+    "matrix_order": 11,
+    "joint_chart_degree": 2
+  },
+  "real_witnesses": 1,
+  "complex_roots_found": 0,
+  "total_stationary": "unknown",
+  "versions": [
+    "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+    "2.4.6",
+    "1.18.0"
+  ],
+  "command": [
+    "python",
+    "paperExamples/M2/POPE_04_06\\iteration_05\\solve_final.py"
+  ],
+  "exit_status": 0,
+  "solve_final_seconds": 3.5261953999979596,
+  "method": "Projective quadratic moment relaxation",
+  "counts": [
+    "10",
+    "66",
+    "1"
+  ],
+  "obstacle": "354 certified boxes give full-SSE lower bound 0.0625. A positive-semidefinite feasible relaxed witness has SSE below 0.5459452635720554; even an exact solution of this relaxation misses the required tolerance. Next add independent quadratic consequences and subdivide the parameter space.",
+  "elapsed": 167.67348980903625
+}

@@ -1,0 +1,1 @@
+Substitute all eight recurrences and use nonlinear least squares with complex-step derivatives and deterministic starts. Every feasible trajectory has exactly this representation, including zero coefficients. Local optimization leaves the unbounded parameter domain uncovered. Exact forward recurrence supplies the feasible upper bound.

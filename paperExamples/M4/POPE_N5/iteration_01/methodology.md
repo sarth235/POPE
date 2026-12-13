@@ -1,0 +1,1 @@
+Sparse pivot elimination. Intersect the exact-fit hyperplane with the coordinate axis of largest nonzero history. Reconstruct the five fitted outputs and use nonnegativity of the original full SSE as the global lower bound. Input-specific rank is checked exactly.

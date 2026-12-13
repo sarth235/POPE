@@ -1,0 +1,13 @@
+paths_successful = 23588
+candidate_classification = "Numerically feasible FONC stationary candidates; local minima not certified."
+paths_returned = 68322
+best_half_sse = 0.27297403923165475
+distinct_verified_candidates = 535
+seed = 73129
+solver_seconds = 1148.2940063
+best_full_sse = 0.5459480784633095
+global_optimality_established = false
+paths_unsuccessful = 44734
+verified_real_before_deduplication = 535
+phase_at_exit = "requesting path result 68323"
+status = "iterator_exhausted"

@@ -1,0 +1,14 @@
+M2
+Order: 2
+Equation: y(k+2) = a*y(k+1) + b*y(k) + d*y(k)*y(k+1)
+
+Generating parameters:
+  a = -0.27000000000000002
+  b = 0.76000000000000001
+  d = -2.6899999999999999
+
+Generating initial outputs:
+  y(0) = 0.01
+  y(1) = 0.57999999999999996
+
+Measurements: N10_snr0 (0 dB) in datasets.mat.

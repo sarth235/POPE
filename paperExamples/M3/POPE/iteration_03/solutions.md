@@ -1,0 +1,1 @@
+One reported feasible trajectory, identified by its exact reconstructed vector. Root enumeration was not used; isolated complex roots found: 0. Total stationary solutions and uniqueness unknown. Intermediate search probes are not counted.

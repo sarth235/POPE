@@ -1,0 +1,10 @@
+{
+  "command": [
+    "python",
+    "paperExamples/M4/POPE_N10\\iteration_02\\solve_final.py"
+  ],
+  "exit": 0,
+  "solve_final_seconds": 15.497138999999152,
+  "finished_epoch": 1794941023.6767945,
+  "end_to_end_seconds": 96.01979541778564
+}

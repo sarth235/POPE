@@ -1,0 +1,1 @@
+{"command": ["python", "paperExamples/M4/POPE_N5\\iteration_02\\solve_final.py"], "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]", "stdout": "Exact original recurrence and zero full SSE verified.\n", "stderr": "", "exit_code": 0, "solve_final_seconds": 0.6457577000001038, "finished_utc": "2026-11-17T18:58:47.649070+00:00"}

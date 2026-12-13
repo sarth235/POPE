@@ -1,0 +1,1 @@
+Bound the rational objective on two compact intervals by the minimum ratio of corresponding degree-six Bernstein coefficients (positive denominator coefficients). Bisect the lowest-bound box, retain an exactly feasible midpoint upper bound, and stop at the frozen gap. Dyadic leaves partition both charts and cover infinity. This certificate uses no derivative or root count.

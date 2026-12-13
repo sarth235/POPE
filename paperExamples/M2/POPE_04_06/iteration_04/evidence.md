@@ -1,0 +1,1 @@
+See [system](system), [method](methodology.md), [execution](execution.json), [solver](solve_final.py), [original verifier](../verify.py), [bound](bound.json) and [result](result.json). Exact Gram tests bracket the strongest full-SSE lower bound from this inequality below 0.031365. The feasible SSE exceeds 0.54594. Next test a quadratic moment relaxation at fixed parameters.

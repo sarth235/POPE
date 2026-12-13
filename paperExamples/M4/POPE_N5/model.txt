@@ -1,0 +1,17 @@
+M4
+Order: 4
+Equation: y(k+4) = a1*y(k+3) + a2*y(k+2) + a3*y(k+1) + a4*y(k)
+
+Generating parameters:
+  a1 = 1.3983855645527201
+  a2 = -1.8205136603611218
+  a3 = 1.3983855645527201
+  a4 = -1
+
+Generating initial outputs:
+  y(0) = 0.85573471225431585
+  y(1) = 0.12732704255355351
+  y(2) = -0.26869497440266987
+  y(3) = -0.14378132345957662
+
+Measurements: N5_snr0 (0 dB) in datasets.mat.

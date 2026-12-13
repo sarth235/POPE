@@ -1,0 +1,4 @@
+Source model.txt, datasets.mat and foncs_N10_snr0.txt. Selected inputs beside this file, SHA-256 in input_hashes.txt. N10_snr0 contains ten binary64 measurements, used as exact dyadic rationals. Unit weights; all ten outputs, including z0, and both real coefficients are free. No bounds. Generator parameters and branch schedule are provenance only. Shared tolerances from agent/numerical_tolerances.json. No historical M3 results or reductions read. The generic policy mentions a previous M3 run. The source directory listing exposed filenames only. Creation time of the frozen campaign marks the start of approach 1, conservatively including input staging and interpreter discovery.
+
+
+The checksums here cover the packaged inputs. The MAT file contains only the observed record for this case. Its measurement values retain the original binary64 representation.

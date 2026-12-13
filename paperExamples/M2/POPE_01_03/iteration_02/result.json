@@ -1,0 +1,94 @@
+{
+  "best": {
+    "q": [
+      -0.3372521641517693,
+      0.7551798813349495,
+      -1.6569415734716804,
+      0.18486117088416032,
+      0.8132220817681024
+    ],
+    "trajectory": [
+      0.18486117088416032,
+      0.8132220817681024,
+      -0.38375077604840335,
+      1.2606391219389852,
+      0.08662654425441141,
+      0.7418483221413961,
+      -0.29125261852967843,
+      1.016462026238123,
+      -0.07221917826744033,
+      0.9136006001619326
+    ],
+    "sse": 0.5459480784633096,
+    "half_sse": 0.2729740392316548,
+    "upper": 0.5459480784633096,
+    "exact_feasible": true,
+    "residuals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      1.0467084262802868,
+      2.5212782438779704,
+      1.6031613637222968,
+      1.9040186050241557,
+      0.7133424838803631,
+      2.032924052476246,
+      1.1255042720532706,
+      1.8272012003238651
+    ]
+  },
+  "lower": 0.0,
+  "gap": 0.5459480784633096,
+  "threshold": 5.503675431869122e-10,
+  "scale": 5.493675431869121,
+  "policy": {
+    "policy_id": "shared-numerical-optimality-v1",
+    "feasibility_atol": 1e-10,
+    "feasibility_rtol": 1e-08,
+    "objective_gap_atol": 1e-12,
+    "objective_gap_rtol": 1e-10
+  },
+  "status": "Not certain",
+  "degree": {
+    "equalities": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "objective": 2
+  },
+  "real_witnesses": 1,
+  "complex_roots_found": 0,
+  "total_stationary": "unknown",
+  "versions": [
+    "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+    "2.4.6",
+    "1.18.0"
+  ],
+  "command": [
+    "python",
+    "paperExamples/M2/POPE_01_03\\iteration_02\\solve_final.py"
+  ],
+  "exit_status": 0,
+  "solve_final_seconds": 1.8442646000003151,
+  "end_to_end_seconds": 36.9339919090271,
+  "start_unix": 1794942296.218,
+  "end_unix": 1794942333.1519918,
+  "method": "Simultaneous constrained fit and Lagrangian dual",
+  "equations": 9,
+  "variables": 13,
+  "max_degree": 3,
+  "coverage": "Every nonzero constant multiplier gives an unbounded Lagrangian and the zero multiplier gives lower bound zero. Next, eliminate parameters to obtain a trajectory-only lower bound."
+}

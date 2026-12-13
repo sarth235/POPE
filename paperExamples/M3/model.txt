@@ -1,0 +1,14 @@
+M3
+Order: 1
+Equation: y(k+1)^2 + a*y(k)*y(k+1) + b*y(k)^2 = 0
+
+Generating parameters:
+  a = 0.10000000000000001
+  b = -0.99750000000000005
+
+Generating initial outputs:
+  y(0) = 0.20000000000000001
+
+Branch: choose the larger root first, then the root farthest from the preceding output. Ties choose the smaller root.
+
+Measurements: N10_snr0 (0 dB) in datasets.mat.

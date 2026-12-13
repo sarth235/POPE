@@ -1,0 +1,3 @@
+Exact interval exclusion gives full-SSE lower bound 0.0017371093647738. A point satisfying the relaxed minor has full SSE below 0.074615, so even an exact one-minor relaxation cannot certify the incumbent.
+
+See system, methodology.md, solve_final.py, ../verify.py, candidate_costs.json and result.json. Route: original recurrence -> Trajectory minors and interval exclusion -> exact rational reconstruction -> Not certain.

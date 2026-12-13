@@ -1,0 +1,2 @@
+Case,Status,TimeoutRun,CandidateCSV,Run1_Seconds,Run1_PathsTracked,Run1_Status,Run2_Seconds,Run2_PathsTracked,Run2_Status,Run3_Seconds,Run3_PathsTracked,Run3_Status,Run4_Seconds,Run4_PathsTracked,Run4_Status,Run5_Seconds,Run5_PathsTracked,Run5_Status,WarmAverageSeconds
+N10_snr0,solver_error,,homotopy_N10_snr0.csv,45.6807586,3663,solver_error,27.6621581,3854,solver_error,60.7114281,8424,completed,68.0064063,8424,completed,78.9021413,8424,completed,

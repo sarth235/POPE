@@ -1,0 +1,1 @@
+One best feasible witness retained after selection. Exact binary inputs (a,b,d,z0,z1) determine the witness. No complex roots enumerated. Total stationary solutions and uniqueness unknown. See candidate_costs.json for original residuals and costs.

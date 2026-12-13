@@ -1,0 +1,31 @@
+Julia 1.13.3 HC 2.22.4, seed 73129, threads 1
+path 1 at_infinity
+path 2 success
+verified [9.95878814016642e-33, 1.504632769052528e-36, 2.465190328815662e-32, -7.52316384526264e-37, 1.7965315262487184e-33, 0.12863869650207826, -0.6857162166236065, -0.2877097336478757, 1.877960919986584, -0.8326886216062221] residual=2.052735936898503e-32 half-SSE=1.7668007999950304
+path 3 at_infinity
+path 4 at_infinity
+isolated paths=4 best half-SSE=1.7668007999950304
+isolated stage seconds=39.0550612
+decomposition seconds=91.0635286
+Numerical irreducible decomposition with 2 components
+=====================================================
+• 1 component(s) of dimension 3.
+• 1 component(s) of dimension 0.
+
+ degree table of components:
+╭───────────┬───────────────────────╮
+│ dimension │ degrees of components │
+├───────────┼───────────────────────┤
+│     3     │           1           │
+│     0     │           1           │
+╰───────────┴───────────────────────╯
+
+witness set dim=0 degree=1 irreducible=true
+original witness max imaginary=0.0 residual=3.8934355277724873e-208
+verified [-2.222346752812061e-208, -9.733588819431218e-209, 0.0, 0.0, -3.8934355277724873e-208, 0.12863869650207826, -0.6857162166236065, -0.2877097336478757, 1.877960919986584, -0.8326886216062221] residual=3.8934355277724873e-208 half-SSE=1.7668007999950304
+witness set dim=3 degree=1 irreducible=true
+original witness max imaginary=3.726959810170907 residual=2.482534153247273e-16
+real slice codimension=3 degree=1
+verified [1.5637566898939819, -0.23957262153394315, -0.5709880912333439, 0.10711597887553696, -0.8326886216062225, 2.051642771678005, -1.3995996903432562, -2.683433358808172, -1.5951869505528598, 1.0678191132359538e-16] residual=7.045634423353434e-16 half-SSE=2.878302301886724e-31
+real slicing and verification seconds=10.9719958
+best half-SSE=2.878302301886724e-31

@@ -1,0 +1,5 @@
+# Structured data perturbation and distance to rank loss
+
+Exact Gram tests bracket the strongest full-SSE lower bound from this inequality below 0.031365. The feasible SSE exceeds 0.54594. Next test a quadratic moment relaxation at fixed parameters.
+
+Full SSE 0.5459480784633162, half-SSE 0.2729740392316581. Lower bound 0.03136467086640429, gap 0.514583407597, tolerance 5.50367543187e-10. Parameters a,b,d and fitted initial outputs: [-0.3372521507745081, 0.7551798622396753, -1.6569414964497653, 0.18486117419164758, 0.8132220989815448]. Trajectory: [0.18486117419164758, 0.8132220989815448, -0.38375077015752707, 1.2606390912601861, 0.08662651416822427, 0.7418483618654257, -0.29125261014758874, 1.016462027573415, -0.07221918950375346, 0.9136005980142314]. Original recurrence residual exactly zero.

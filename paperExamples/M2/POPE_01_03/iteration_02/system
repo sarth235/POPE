@@ -1,0 +1,1 @@
+Variables z0..z9,a,b,d unrestricted. Eight equations g_k=z[k+2]-a*z[k+1]-b*z[k]-d*z[k]*z[k+1]=0, k=0..7, each degree 3. Minimize J=sum((z-y)^2), degree 2. 9 counted expressions, 13 unknowns. No divisions or branches. For dual assessment consider J+lambda'g for unrestricted primal variables.

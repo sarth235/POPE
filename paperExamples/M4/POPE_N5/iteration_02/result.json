@@ -1,0 +1,64 @@
+{
+  "method": "Trajectory projection and Rayleigh quotient",
+  "expressions": 1,
+  "variables": 4,
+  "degree": "rational 2/2",
+  "degrees": [
+    {
+      "numerator": 2,
+      "denominator": 2
+    }
+  ],
+  "roots": "Zero isolated complex roots sought or enumerated; projection returns one optimizing normal.",
+  "iteration": 2,
+  "start": "2026-11-17T18:58:15.1920650+00:00",
+  "end": "2026-11-17T18:58:55.752432+00:00",
+  "end_to_end_seconds": 40.560367,
+  "solve_final_seconds": 0.6457577000001038,
+  "all_solver_process_seconds": 0.6457577000001038,
+  "status": "Global (exact)",
+  "full_SSE": 0,
+  "half_SSE": 0,
+  "guaranteed": true,
+  "distinct_real_feasible_candidates_returned": 1,
+  "total_global_minimizers": "infinite",
+  "stationary_count": "unknown",
+  "witness": {
+    "a": [
+      "-115780764847926989311336180874368/3686830961472554787800247516973993",
+      "617176247802116740217610204400256/3686830961472554787800247516973993",
+      "258952041040047677253238119880304/3686830961472554787800247516973993",
+      "-1690251515157809073923368330029056/3686830961472554787800247516973993"
+    ],
+    "z": [
+      "440158377869041/281474976710656",
+      "-8631513352547507/36028797018963968",
+      "-2571501754911481/4503599627370496",
+      "482407482549293/4503599627370496",
+      "-1875048082990717/2251799813685248"
+    ]
+  },
+  "verification": {
+    "full_SSE": "0",
+    "half_SSE": "0",
+    "residual": "0",
+    "feasible": true,
+    "scale": "4586877121735508450850771209540777/1298074214633706907132624082305024",
+    "constraint_scale": "1875048082990717/1125899906842624",
+    "feasibility_threshold": "47157677051478581/2814749767106560000000000",
+    "L": 0,
+    "U": 0,
+    "gap": 0,
+    "objective_threshold": "114996446597046137998052436259095681/324518553658426726783156020576256000000000000",
+    "policy": {
+      "policy_id": "shared-numerical-optimality-v1",
+      "feasibility_atol": "1/10000000000",
+      "feasibility_rtol": "1/100000000",
+      "objective_gap_atol": "1/1000000000000",
+      "objective_gap_rtol": "1/10000000000"
+    },
+    "uncertainty": 0,
+    "exact_zero_proof": true,
+    "complete_system_proof": false
+  }
+}

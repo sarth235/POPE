@@ -1,0 +1,61 @@
+{
+  "method": "Coordinate-pivot elimination",
+  "expressions": 1,
+  "variables": 1,
+  "degree": 1,
+  "degrees": [
+    1
+  ],
+  "roots": "One isolated root of the scalar linear section, real.",
+  "iteration": 1,
+  "start": "2026-11-17T18:55:23.0516422+00:00",
+  "end": "2026-11-17T18:58:15.170632+00:00",
+  "end_to_end_seconds": 172.11899,
+  "solve_final_seconds": 0.4683733999991091,
+  "all_solver_process_seconds": 0.4683733999991091,
+  "status": "Global (exact)",
+  "full_SSE": 0,
+  "half_SSE": 0,
+  "guaranteed": true,
+  "distinct_real_feasible_candidates_returned": 1,
+  "total_global_minimizers": "infinite",
+  "stationary_count": "unknown",
+  "witness": {
+    "a": [
+      "0",
+      "0",
+      "0",
+      "-1875048082990717/3521267022952328"
+    ],
+    "z": [
+      "440158377869041/281474976710656",
+      "-8631513352547507/36028797018963968",
+      "-2571501754911481/4503599627370496",
+      "482407482549293/4503599627370496",
+      "-1875048082990717/2251799813685248"
+    ]
+  },
+  "verification": {
+    "full_SSE": "0",
+    "half_SSE": "0",
+    "residual": "0",
+    "feasible": true,
+    "scale": "4586877121735508450850771209540777/1298074214633706907132624082305024",
+    "constraint_scale": "1875048082990717/1125899906842624",
+    "feasibility_threshold": "47157677051478581/2814749767106560000000000",
+    "L": 0,
+    "U": 0,
+    "gap": 0,
+    "objective_threshold": "114996446597046137998052436259095681/324518553658426726783156020576256000000000000",
+    "policy": {
+      "policy_id": "shared-numerical-optimality-v1",
+      "feasibility_atol": "1/10000000000",
+      "feasibility_rtol": "1/100000000",
+      "objective_gap_atol": "1/1000000000000",
+      "objective_gap_rtol": "1/10000000000"
+    },
+    "uncertainty": 0,
+    "exact_zero_proof": true,
+    "complete_system_proof": false
+  }
+}

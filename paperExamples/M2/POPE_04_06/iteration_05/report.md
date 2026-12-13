@@ -1,0 +1,5 @@
+# Projective quadratic moment relaxation
+
+354 certified boxes give full-SSE lower bound 0.0625. A positive-semidefinite feasible relaxed witness has SSE below 0.5459452635720554; even an exact solution of this relaxation misses the required tolerance. Next add independent quadratic consequences and subdivide the parameter space.
+
+Full SSE 0.5459480784633143, half-SSE 0.2729740392316571. Lower bound 0.0625, gap 0.483448078463, tolerance 5.50367543187e-10. Parameters a,b,d and fitted initial outputs: [-0.33725217177977074, 0.7551798894165722, -1.6569415997677979, 0.18486117887004572, 0.8132220769960091]. Trajectory: [0.18486117887004572, 0.8132220769960091, -0.38375078636964555, 1.2606391503949421, 0.08662656651986485, 0.7418482921846199, -0.29125262132972235, 1.0164620074433943, -0.0722191807201256, 0.9136005993734264]. Original recurrence residual exactly zero.

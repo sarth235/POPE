@@ -1,0 +1,1 @@
+One distinct rational feasible pair returned (exact coordinate equality). No complex roots enumerated. Total complex stationary count unknown.

@@ -1,0 +1,3 @@
+Every nonzero constant multiplier gives an unbounded Lagrangian and the zero multiplier gives lower bound zero. Next, eliminate parameters to obtain a trajectory-only lower bound.
+
+See system, methodology.md, solve_final.py, ../verify.py, candidate_costs.json and result.json. Route: original recurrence -> Simultaneous constrained fit and Lagrangian dual -> exact rational reconstruction -> Not certain.

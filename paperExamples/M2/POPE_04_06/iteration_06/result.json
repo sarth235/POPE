@@ -1,0 +1,104 @@
+{
+  "best": {
+    "q": [
+      -0.33725216123147406,
+      0.755179892458776,
+      -1.6569416187664556,
+      0.18486116155287585,
+      0.8132220667688718
+    ],
+    "trajectory": [
+      0.18486116155287585,
+      0.8132220667688718,
+      -0.3837507632469012,
+      1.2606391015685272,
+      0.08662654242434432,
+      0.7418483234514587,
+      -0.2912526180728301,
+      1.0164620443323227,
+      -0.07221916292420551,
+      0.9136005993966655
+    ],
+    "sse": 0.5459480784633106,
+    "half_sse": 0.2729740392316553,
+    "upper": 0.5459480784633107,
+    "exact_feasible": true,
+    "residuals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      1.0467083906964127,
+      2.5212782031370544,
+      1.6031613281620039,
+      1.9040186023036967,
+      0.7133424821298441,
+      2.0329240886646454,
+      1.12550428411083,
+      1.827201198793331
+    ]
+  },
+  "lower": 0.5459480779683107,
+  "gap": 4.950000409564836e-10,
+  "threshold": 5.503675431869122e-10,
+  "scale": 5.493675431869121,
+  "policy": {
+    "policy_id": "shared-numerical-optimality-v1",
+    "feasibility_atol": 1e-10,
+    "feasibility_rtol": 1e-08,
+    "objective_gap_atol": 1e-12,
+    "objective_gap_rtol": 1e-10
+  },
+  "status": "Global within numerical tolerance",
+  "degree": {
+    "recurrences": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "normalization": 1,
+    "objective": 1,
+    "matrix_order": 11,
+    "joint_chart_degree": 2
+  },
+  "real_witnesses": 1,
+  "complex_roots_found": 0,
+  "total_stationary": "unknown",
+  "versions": [
+    "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+    "2.4.6",
+    "1.18.0"
+  ],
+  "command": [
+    "python",
+    "paperExamples/M2/POPE_04_06\\iteration_06\\solve_final.py"
+  ],
+  "exit_status": 0,
+  "solve_final_seconds": 105.42446930000006,
+  "method": "Augmented quadratic identities and projective box certification",
+  "counts": [
+    "17",
+    "66",
+    "1"
+  ],
+  "obstacle": "Certified globally within tolerance. The separate verifier covered all four projective charts with 84,599 boxes, checking 676,792 corner matrices (289 by exact integer fallback). The full-SSE gap is below 4.951e-10.",
+  "elapsed": 645.73375415802
+}

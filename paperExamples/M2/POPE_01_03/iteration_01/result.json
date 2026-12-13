@@ -1,0 +1,96 @@
+{
+  "best": {
+    "q": [
+      -0.3372521526210709,
+      0.7551799163710822,
+      -1.6569417145051915,
+      0.1848611408862348,
+      0.8132220337600532
+    ],
+    "trajectory": [
+      0.1848611408862348,
+      0.8132220337600532,
+      -0.3837507327334779,
+      1.2606390502651972,
+      0.08662653440555472,
+      0.7418483319616372,
+      -0.29125261605683,
+      1.0164620876253045,
+      -0.0722191283742846,
+      0.9136005981416809
+    ],
+    "sse": 0.5459480784633225,
+    "half_sse": 0.27297403923166125,
+    "upper": 0.5459480784633226,
+    "exact_feasible": true,
+    "residuals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      1.046708307296415,
+      2.5212781005303944,
+      1.6031612280773684,
+      1.9040185851067841,
+      0.7133424701294669,
+      2.032924175250609,
+      1.1255043066919945,
+      1.8272011962833619
+    ]
+  },
+  "lower": 0.0,
+  "gap": 0.5459480784633226,
+  "threshold": 5.503675431869122e-10,
+  "scale": 5.493675431869121,
+  "policy": {
+    "policy_id": "shared-numerical-optimality-v1",
+    "feasibility_atol": 1e-10,
+    "feasibility_rtol": 1e-08,
+    "objective_gap_atol": 1e-12,
+    "objective_gap_rtol": 1e-10
+  },
+  "status": "Not certain",
+  "degree": {
+    "objective": 218,
+    "trajectory": [
+      1,
+      1,
+      3,
+      5,
+      9,
+      15,
+      25,
+      41,
+      67,
+      109
+    ]
+  },
+  "real_witnesses": 1,
+  "complex_roots_found": 0,
+  "total_stationary": "unknown",
+  "versions": [
+    "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+    "2.4.6",
+    "1.18.0"
+  ],
+  "command": [
+    "python",
+    "paperExamples/M2/POPE_01_03\\iteration_01\\solve_final.py"
+  ],
+  "exit_status": 0,
+  "solve_final_seconds": 2.1856750000006286,
+  "end_to_end_seconds": 140.68104934692383,
+  "start_unix": 1794942155.534,
+  "end_unix": 1794942296.2150493,
+  "method": "Forward shooting",
+  "equations": 1,
+  "variables": 5,
+  "max_degree": 218,
+  "coverage": "The degree-218 objective is nonconvex. The universal lower bound of zero leaves a positive gap. Next, retain intermediate states to lower the polynomial degree."
+}

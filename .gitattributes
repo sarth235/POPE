@@ -1,0 +1,5 @@
+* -text
+*.mat binary
+*.zip binary
+boxes.json -diff
+degrees.json -diff

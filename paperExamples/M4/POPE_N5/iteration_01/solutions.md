@@ -1,0 +1,1 @@
+One feasible parameter/trajectory pair returned. Distinctness means exact equality of all coordinates. The entire original minimizer set is infinite: z=y and one independent linear equation on four parameters. No enumeration of stationary points. One isolated root of the scalar linear section, real.

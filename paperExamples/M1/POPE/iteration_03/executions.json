@@ -1,0 +1,14 @@
+[
+  {
+    "command": [
+      "python",
+      "paperExamples/M1/POPE\\iteration_03\\solve_final.py"
+    ],
+    "start": 1794940587.5273247,
+    "seconds": 0.27755069732666016,
+    "exit": 0,
+    "stdout": "0.6763585219225772 4.115490326168407 0.14868267025125864 0.07434133512562932 3.75125e-10\n",
+    "stderr": "",
+    "python": "3.12.12 (main, Oct 10 2025, 12:42:57)  [GCC UCRT 15.2.0 64 bit (AMD64)]"
+  }
+]

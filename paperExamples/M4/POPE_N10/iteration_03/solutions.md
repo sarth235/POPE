@@ -1,0 +1,1 @@
+One reported real feasible witness per method, no complex roots enumerated. Total number of stationary points and uniqueness unknown. Each witness is identified by its parameter and trajectory tuple.

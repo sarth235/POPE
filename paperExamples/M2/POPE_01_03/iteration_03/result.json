@@ -1,0 +1,92 @@
+{
+  "best": {
+    "q": [
+      -0.3372521637803287,
+      0.7551798811188094,
+      -1.6569415729988062,
+      0.18486117036684782,
+      0.8132220824016213
+    ],
+    "trajectory": [
+      0.18486117036684782,
+      0.8132220824016213,
+      -0.3837507758165173,
+      1.2606391219636865,
+      0.08662654427497163,
+      0.7418483219179662,
+      -0.29125261814478437,
+      1.016462024987953,
+      -0.07221917850620334,
+      0.9136005992696464
+    ],
+    "sse": 0.5459480784633096,
+    "half_sse": 0.2729740392316548,
+    "upper": 0.5459480784633096,
+    "exact_feasible": true,
+    "residuals": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      1.0467084249552747,
+      2.521278243927373,
+      1.6031613623274539,
+      1.9040186045165142,
+      0.7133424831041815,
+      2.032924049975906,
+      1.1255042697476838,
+      1.8272011985392929
+    ]
+  },
+  "lower": 0.0017371093647738,
+  "gap": 0.5442109690985358,
+  "threshold": 5.503675431869122e-10,
+  "scale": 5.493675431869121,
+  "policy": {
+    "policy_id": "shared-numerical-optimality-v1",
+    "feasibility_atol": 1e-10,
+    "feasibility_rtol": 1e-08,
+    "objective_gap_atol": 1e-12,
+    "objective_gap_rtol": 1e-10
+  },
+  "status": "Not certain",
+  "degree": {
+    "equalities": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "objective": 2,
+    "lower_bound_minor": 5
+  },
+  "real_witnesses": 1,
+  "complex_roots_found": 0,
+  "total_stationary": "unknown",
+  "versions": [
+    "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+    "2.4.6",
+    "1.18.0"
+  ],
+  "command": [
+    "python",
+    "paperExamples/M2/POPE_01_03\\iteration_03\\solve_final.py"
+  ],
+  "exit_status": 0,
+  "solve_final_seconds": 2.24292819999755,
+  "end_to_end_seconds": 56.00443887710571,
+  "start_unix": 1794942333.155,
+  "end_unix": 1794942389.1594388,
+  "method": "Trajectory minors and interval exclusion",
+  "equations": 6,
+  "variables": 10,
+  "max_degree": 5,
+  "coverage": "Exact interval exclusion gives full-SSE lower bound 0.0017371093647738. A point satisfying the relaxed minor has full SSE below 0.074615, so even an exact one-minor relaxation cannot certify the incumbent."
+}

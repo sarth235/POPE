@@ -1,0 +1,5 @@
+Structured data perturbation and distance to rank loss: Exact Gram tests bracket the strongest full-SSE lower bound from this inequality below 0.031365. The feasible SSE exceeds 0.54594. Next test a quadratic moment relaxation at fixed parameters.
+
+Projective quadratic moment relaxation: 354 certified boxes give full-SSE lower bound 0.0625. A positive-semidefinite feasible relaxed witness has SSE below 0.5459452635720554; even an exact solution of this relaxation misses the required tolerance. Next add independent quadratic consequences and subdivide the parameter space.
+
+Augmented quadratic identities and projective box certification: Certified globally within tolerance. The separate verifier covered all four projective charts with 84,599 boxes, checking 676,792 corner matrices (289 by exact integer fallback). The full-SSE gap is below 4.951e-10.

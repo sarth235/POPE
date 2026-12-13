@@ -1,0 +1,7 @@
+{
+  "policy_id": "shared-numerical-optimality-v1",
+  "feasibility_atol": 1e-10,
+  "feasibility_rtol": 1e-8,
+  "objective_gap_atol": 1e-12,
+  "objective_gap_rtol": 1e-10
+}

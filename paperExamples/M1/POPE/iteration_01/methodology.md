@@ -1,0 +1,1 @@
+Profile the amplitude. The sign of the derivative of captured energy P^2/D is the sign of q on the nonnegative axis. Descartes' rule and an exact sign bracket prove a unique maximizing root. Rational interval evaluation encloses its cost.

@@ -1,0 +1,1 @@
+A dual lower bound follows from one polynomial nonnegativity identity on the full nonnegative half-line. A bounded ternary search only proposes the expansion center. Its interval and convergence play no role in validity. Two exact divisions and square completion give a global certificate without locating stationary points or partitioning the domain.

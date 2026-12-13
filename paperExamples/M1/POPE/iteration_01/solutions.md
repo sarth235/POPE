@@ -1,0 +1,1 @@
+One distinct rational feasible pair returned (exact coordinate equality). One positive real root isolated by sign variation and bracketing, defining the unique optimum. Total complex stationary count unknown.

@@ -1,0 +1,1 @@
+All three methods certified the M1 fit on [4,3,2,1]. Full SSE is approximately 0.14868267025125842. The original recurrence residuals vanish in rational arithmetic. See [results](results.md) for the trajectory, coefficient, bounds, runtimes, method comparison and linked artifacts.

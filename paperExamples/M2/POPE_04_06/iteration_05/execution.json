@@ -1,0 +1,8 @@
+{
+  "command": [
+    "python",
+    "paperExamples/M2/POPE_04_06\\iteration_05\\solve_final.py"
+  ],
+  "exit_status": 0,
+  "solve_final_seconds": 3.5261953999979596
+}

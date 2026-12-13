@@ -1,0 +1,12 @@
+time_limit = "none"
+homotopycontinuation_version = "2.22.4"
+julia_version = "1.13.3"
+constraint_tol = 1.0e-7
+merge_tol = 1.0e-7
+start_system = "polyhedral"
+seed = 73129
+case = "M2 N10_snr0"
+max_steps = 10000
+real_tol = 1.0e-8
+fonc_tol = 1.0e-7
+repeats = 1

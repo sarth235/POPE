@@ -1,0 +1,5 @@
+M1
+Order: 1
+Equation: y(k+1) = a*y(k)
+
+Measured outputs: [4, 3, 2, 1]

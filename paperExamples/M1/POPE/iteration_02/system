@@ -1,0 +1,1 @@
+Two charts on 0<=x<=1. Chart 0: a=x, Q=P. Chart 1: a=1/x, Q has reversed coefficients of P. Objective (S D-Q^2)/D, numerator and denominator degree 6 in one variable on each chart; one objective, no equalities. x=0 on chart 1 is the limiting value only. D positive. b=P(a)/D(a). Negative a dominated.

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+/runs/POPE_*/
+/paperExamples/*/homotopy_*/
+/runs/m4_n5_full_timing/measured_*/
+!/runs/m4_n5_full_timing/measured_fbti7ysi/
+*.tex
+*.pdf
+*.bib
+*.bbl
+*.aux
+*.synctex*
+/drafts/
